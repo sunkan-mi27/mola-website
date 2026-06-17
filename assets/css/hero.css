@@ -1,0 +1,248 @@
+/* ============================================
+   MOLÀ — hero.css
+   Hero section + marquee strip
+   ============================================ */
+
+/* ── Hero ── */
+
+.hero {
+  min-height: 100vh;
+  background-color: var(--grey);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 0 6rem;
+  padding-top: 90px;
+  gap: 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle radial glow behind image side */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -10%;
+  right: -5%;
+  width: 55%;
+  height: 110%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(107, 107, 69, 0.07) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+/* ── Hero Text ── */
+
+.hero__text {
+  position: relative;
+  z-index: 2;
+}
+
+.hero__eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--olive);
+  font-weight: 500;
+  margin-bottom: 1.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.hero__eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  background: var(--olive);
+  flex-shrink: 0;
+}
+
+.hero__headline {
+  font-family: var(--font-display);
+  font-size: clamp(3.2rem, 5.5vw, 5.8rem);
+  font-weight: 300;
+  line-height: 1.04;
+  color: var(--charcoal);
+  letter-spacing: -0.01em;
+  margin-bottom: 0.5rem;
+}
+
+.hero__headline em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--olive);
+}
+
+.hero__tagline {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: 0.08em;
+  color: var(--charcoal);
+  opacity: 0.6;
+  margin-bottom: 3rem;
+  margin-top: 0.6rem;
+}
+
+.hero__actions {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* ── Hero Image ── */
+
+.hero__image-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+/* Breathing ring 1 */
+.hero__ring {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border: 1px solid rgba(107, 107, 69, 0.2);
+  border-radius: 50%;
+  animation: ring-breathe 5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Breathing ring 2 */
+.hero__ring--outer {
+  width: 540px;
+  height: 540px;
+  border-color: rgba(107, 107, 69, 0.1);
+  animation-delay: 0.8s;
+}
+
+@keyframes ring-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 0.55;
+  }
+}
+
+/* The clothes image itself */
+.hero__clothes-img {
+  width: 90%;
+  max-width: 480px;
+  position: relative;
+  z-index: 3;
+  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.17));
+  animation: float-gentle 6s ease-in-out infinite;
+  transform-origin: center center;
+  border-radius: 70%;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+}
+
+@keyframes float-gentle {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+    filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.17));
+  }
+  33% {
+    transform: translateY(-15px) rotate(0.5deg);
+    filter: drop-shadow(0 46px 80px rgba(0, 0, 0, 0.22));
+  }
+  66% {
+    transform: translateY(-7px) rotate(-0.3deg);
+    filter: drop-shadow(0 38px 70px rgba(0, 0, 0, 0.19));
+  }
+}
+
+/* ── Marquee Strip ── */
+
+.marquee {
+  background: var(--charcoal);
+  padding: 0.8rem 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee__track {
+  display: inline-flex;
+  animation: marquee-scroll 24s linear infinite;
+}
+
+.marquee__track:hover {
+  animation-play-state: paused;
+}
+
+.marquee__item {
+  font-size: 0.63rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--grey);
+  padding: 0 1.8rem;
+}
+
+.marquee__dot {
+  color: var(--olive-light);
+  padding: 0 0.5rem;
+  font-size: 0.55rem;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 2rem 2rem 4rem;
+    padding-top: 100px;
+    text-align: center;
+    gap: 3rem;
+  }
+
+  .hero__eyebrow {
+    justify-content: center;
+  }
+
+  .hero__actions {
+    justify-content: center;
+  }
+
+  .hero__image-wrap {
+    order: -1;
+  }
+
+  .hero__clothes-img {
+    max-width: 300px;
+    width: 75%;
+  }
+
+  .hero__ring {
+    width: 260px;
+    height: 260px;
+  }
+  .hero__ring--outer {
+    width: 340px;
+    height: 340px;
+  }
+}

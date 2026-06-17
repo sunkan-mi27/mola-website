@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop Molà — Premium nightwear for him, her, and couples." />
+  <title>Shop — Molà</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/nav.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+  <link rel="stylesheet" href="assets/css/footer.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════ -->
+  <nav class="nav scrolled" id="mainNav">
+    <a href="index.html" class="nav__logo">Molà</a>
+    <ul class="nav__links">
+      <li><a href="shop.html" class="active">Shop</a></li>
+      <li><a href="couples.html">Couples</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav__right">
+      <a href="cart.html" class="nav__cart">
+        Bag <span class="nav__cart-count" style="display:none;">0</span>
+      </a>
+      <button class="nav__burger" id="navBurger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav__overlay" id="navOverlay"></div>
+  <nav class="nav__drawer" id="navDrawer">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="couples.html">Couples</a>
+    <a href="about.html">About</a>
+    <a href="cart.html">Bag</a>
+  </nav>
+
+  <!-- ══════════════════════════════════════
+       SHOP PAGE
+  ══════════════════════════════════════ -->
+  <main class="page-wrap">
+    <div class="shop-page">
+
+      <div class="shop-page__header reveal">
+        <div class="eyebrow">The Collection</div>
+        <h1 class="section-title">All Pieces</h1>
+        <p class="shop-page__subtitle">Premium nightwear crafted for rest, romance, and everything in between.</p>
+      </div>
+
+      <div class="shop-layout">
+
+        <!-- Filters -->
+        <aside class="filters">
+          <div class="filters__title">Filter</div>
+
+          <div class="filters__group">
+            <div class="filters__group-label">Category</div>
+            <ul class="filters__list">
+              <li class="active">
+                <span class="filters__check">✓</span> All
+              </li>
+              <li>
+                <span class="filters__check"></span> Women's
+              </li>
+              <li>
+                <span class="filters__check"></span> Men's
+              </li>
+              <li>
+                <span class="filters__check"></span> Couples Sets
+              </li>
+              <li>
+                <span class="filters__check"></span> Gift Sets
+              </li>
+            </ul>
+          </div>
+
+          <div class="filters__group">
+            <div class="filters__group-label">Size</div>
+            <ul class="filters__list">
+              <li><span class="filters__check"></span> XS</li>
+              <li><span class="filters__check"></span> S</li>
+              <li><span class="filters__check"></span> M</li>
+              <li><span class="filters__check"></span> L</li>
+              <li><span class="filters__check"></span> XL</li>
+            </ul>
+          </div>
+
+          <div class="filters__group">
+            <div class="filters__group-label">Price</div>
+            <ul class="filters__list">
+              <li><span class="filters__check"></span> Under ₦20,000</li>
+              <li><span class="filters__check"></span> ₦20,000 – ₦35,000</li>
+              <li><span class="filters__check"></span> Above ₦35,000</li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Product Grid -->
+        <div>
+          <div class="shop-top">
+            <span class="shop-count">12 pieces</span>
+            <select class="shop-sort">
+              <option>Sort: Featured</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Newest First</option>
+            </select>
+          </div>
+
+          <div class="shop-grid">
+
+            <article class="card reveal reveal-d1">
+              <span class="card__badge">Hers</span>
+              <div class="card__wish">♡</div>
+              <div class="card__img-zone">
+                <span class="card__placeholder">🌙</span>
+                <div class="card__overlay">
+                  <a href="product.html" class="card__cta">Quick View</a>
+                </div>
+              </div>
+              <div class="card__body">
+                <div class="card__tag">Women's</div>
+                <div class="card__name">The Silk Dream Set</div>
+                <div class="card__price">₦18,500</div>
+              </div>
+            </article>
+
+            <article class="card reveal reveal-d2">
+              <span class="card__badge">His</span>
+              <div class="card__wish">♡</div>
+              <div class="card__img-zone">
+                <span class="card__placeholder">🌙</span>
+                <div class="card__overlay">
+                  <a href="product.html" class="card__cta">Quick View</a>
+                </div>
+              </div>
+              <div class="card__body">
+                <div class="card__tag">Men's</div>
+                <div class="card__name">The Cloud Comfort Set</div>
+                <div class="card__price">₦16,500</div>
+              </div>
+            </article>
+
+            <article class="card reveal reveal-d3">
+              <span class="card__badge card__badge--dark">New</span>
+              <div class="card__wish">♡</div>
+              <div class="card__img-zone" style="background:linear-gradient(135deg,#C8C8C8,#D8D8D8);">
+                <span class="card__placeholder">💤</span>
+                <div class="card__overlay">
+                  <a href="couples.html" class="card__cta">View Set</a>
+                </div>
+              </div>
+              <div class="card__body">
+                <div class="card__tag">Couples Set</div>
+                <div class="card__name">Dreaming Together</div>
+                <div class="card__price">₦32,000</div>
+              </div>
+            </article>
+
+            <article class="card reveal reveal-d1">
+              <div class="card__wish">♡</div>
+              <div class="card__img-zone">
+                <span class="card__placeholder">🌙</span>
+                <div class="card__overlay">
+                  <a href="product.html" class="card__cta">Quick View</a>
+                </div>
+              </div>
+              <div class="card__body">
+                <div class="card__tag">Women's</div>
+                <div class="card__name">The Velvet Rest Robe</div>
+                <div class="card__price">₦22,000</div>
+              </div>
+            </article>
+
+            <article class="card reveal reveal-d2">
+              <div class="card__wish">♡</div>
+              <div class="card__img-zone">
+                <span class="card__placeholder">🌙</span>
+                <div class="card__overlay">
+                  <a href="product.html" class="card__cta">Quick View</a>
+                </div>
+              </div>
+              <div class="card__body">
+                <div class="card__tag">Men's</div>
+                <div class="card__name">The Deep Sleep Shorts</div>
+                <div class="card__price">₦9,500</div>
+              </div>
+            </article>
+
+            <article class="card reveal reveal-d3">
+              <span class="card__badge">Gift</span>
+              <div class="card__wish">♡</div>
+              <div class="card__img-zone" style="background:linear-gradient(135deg,#C0C0C0,#D0D0D0);">
+                <span class="card__placeholder">🎁</span>
+                <div class="card__overlay">
+                  <a href="product.html" class="card__cta">Quick View</a>
+                </div>
+              </div>
+              <div class="card__body">
+                <div class="card__tag">Gift Set</div>
+                <div class="card__name">The Molà Gift Box</div>
+                <div class="card__price">₦38,000</div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand-name">Molà</div>
+        <div class="footer__tagline">A Dream You Can Wear 💤</div>
+        <div class="footer__social">
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="#">WhatsApp</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__col-title">Shop</div>
+        <ul class="footer__links">
+          <li><a href="shop.html">Women's</a></li>
+          <li><a href="shop.html">Men's</a></li>
+          <li><a href="couples.html">Couples Sets</a></li>
+          <li><a href="shop.html">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Help</div>
+        <ul class="footer__links">
+          <li><a href="#">Sizing Guide</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Contact</div>
+        <ul class="footer__links">
+          <li><a href="mailto:hello@molabrand.ng">hello@molabrand.ng</a></li>
+          <li><a href="#">+234 000 000 0000</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__copy">© 2025 Molà. All rights reserved.</div>
+      <div class="footer__mo">MO</div>
+      <div class="footer__legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/nav.js"></script>
+  <script src="assets/js/reveal.js"></script>
+
+</body>
+</html>

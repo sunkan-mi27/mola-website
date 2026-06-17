@@ -1,0 +1,200 @@
+/* ============================================
+   MOLÀ — nav.css
+   Navigation bar — fixed, blur, scroll effect
+   ============================================ */
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 4rem;
+  background: rgba(212, 212, 212, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(26, 26, 26, 0.07);
+  transition: padding var(--ease), background var(--ease), box-shadow var(--ease);
+}
+
+.nav.scrolled {
+  padding: 0.75rem 4rem;
+  background: rgba(202, 202, 202, 0.97);
+  box-shadow: 0 2px 28px rgba(0, 0, 0, 0.07);
+}
+
+/* ── Logo ── */
+
+.nav__logo {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--charcoal);
+  transition: color var(--ease);
+}
+
+.nav__logo:hover { color: var(--olive); }
+
+/* ── Centre Links ── */
+
+.nav__links {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.nav__links a {
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--charcoal);
+  position: relative;
+  transition: color var(--ease);
+}
+
+.nav__links a::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  right: 100%;
+  height: 1px;
+  background: var(--olive);
+  transition: right 0.25s ease;
+}
+
+.nav__links a:hover { color: var(--olive); }
+.nav__links a:hover::after { right: 0; }
+
+/* Active state */
+.nav__links a.active {
+  color: var(--olive);
+}
+.nav__links a.active::after { right: 0; }
+
+/* ── Right Side ── */
+
+.nav__right {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+}
+
+.nav__cart {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--charcoal);
+  transition: color var(--ease);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nav__cart:hover { color: var(--olive); }
+
+.nav__cart-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  background: var(--charcoal);
+  color: var(--grey);
+  font-size: 0.55rem;
+  border-radius: 50%;
+  transition: background var(--ease);
+}
+
+.nav__cart:hover .nav__cart-count {
+  background: var(--olive);
+}
+
+/* ── Mobile Hamburger ── */
+
+.nav__burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.nav__burger span {
+  display: block;
+  width: 24px;
+  height: 1.5px;
+  background: var(--charcoal);
+  transition: transform var(--ease), opacity var(--ease);
+}
+
+.nav__burger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+.nav__burger.open span:nth-child(2) { opacity: 0; }
+.nav__burger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+/* ── Mobile Drawer ── */
+
+.nav__drawer {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  bottom: 0;
+  width: 75vw;
+  max-width: 320px;
+  background: var(--grey);
+  z-index: 999;
+  padding: 6rem 2.5rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: -8px 0 40px rgba(0,0,0,0.12);
+}
+
+.nav__drawer.open { right: 0; }
+
+.nav__drawer a {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 300;
+  color: var(--charcoal);
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(26,26,26,0.08);
+  transition: color var(--ease);
+}
+
+.nav__drawer a:hover { color: var(--olive); }
+
+.nav__overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.25);
+  z-index: 998;
+  backdrop-filter: blur(2px);
+}
+
+.nav__overlay.open { display: block; }
+
+/* ── Responsive ── */
+
+@media (max-width: 900px) {
+  .nav {
+    padding: 1rem 2rem;
+  }
+  .nav.scrolled {
+    padding: 0.7rem 2rem;
+  }
+  .nav__links {
+    display: none;
+  }
+  .nav__burger {
+    display: flex;
+  }
+}

@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The Silk Dream Set — Molà Premium Nightwear."
+    />
+    <title>The Silk Dream Set — Molà</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="assets/css/nav.css" />
+    <link rel="stylesheet" href="assets/css/sections.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <nav class="nav scrolled" id="mainNav">
+      <a href="index.html" class="nav__logo">Molà</a>
+      <ul class="nav__links">
+        <li><a href="shop.html" class="active">Shop</a></li>
+        <li><a href="couples.html">Couples</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav__right">
+        <a href="cart.html" class="nav__cart">
+          Bag <span class="nav__cart-count" style="display: none">0</span>
+        </a>
+        <button class="nav__burger" id="navBurger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="nav__overlay" id="navOverlay"></div>
+    <nav class="nav__drawer" id="navDrawer">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="couples.html">Couples</a>
+      <a href="about.html">About</a>
+      <a href="cart.html">Bag</a>
+    </nav>
+
+    <!-- PRODUCT PAGE -->
+    <main class="page-wrap">
+      <div class="product-page" data-product>
+        <div class="product-layout">
+          <!-- Gallery -->
+          <div class="product-gallery reveal">
+            <div class="product-gallery__main">
+              <div
+                style="
+                  width: 100%;
+                  height: 100%;
+                  background: var(--grey-mid);
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                "
+              >
+                <span
+                  style="
+                    font-family: var(--font-display);
+                    font-size: 6rem;
+                    font-weight: 300;
+                    color: rgba(26, 26, 26, 0.06);
+                  "
+                  >🌙</span
+                >
+              </div>
+            </div>
+            <div class="product-gallery__thumbs">
+              <div class="product-gallery__thumb active"></div>
+              <div class="product-gallery__thumb"></div>
+              <div class="product-gallery__thumb"></div>
+              <div class="product-gallery__thumb"></div>
+            </div>
+          </div>
+
+          <!-- Info -->
+          <div class="product-info reveal reveal-d1">
+            <div class="product-info__breadcrumb">
+              <a href="index.html">Home</a> · <a href="shop.html">Shop</a> ·
+              Women's
+            </div>
+
+            <div class="product-info__tag">Women's Collection</div>
+            <h1 class="product-info__name">The Silk Dream Set</h1>
+            <div class="product-info__price">₦18,500</div>
+            <div class="product-info__price-note">
+              Free delivery on orders above ₦50,000
+            </div>
+
+            <div class="product-info__divider"></div>
+
+            <!-- Size -->
+            <div class="size-label">Size</div>
+            <div class="size-grid">
+              <button class="size-btn" data-size="XS">XS</button>
+              <button class="size-btn active" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+
+            <!-- Colour -->
+            <div class="colour-label">
+              Colour — <span id="selectedColour">Blush</span>
+            </div>
+            <div class="colour-grid">
+              <div
+                class="colour-dot active"
+                data-colour="Blush"
+                style="background: #e8c4b8"
+                title="Blush"
+              ></div>
+              <div
+                class="colour-dot"
+                data-colour="Sage"
+                style="background: #b2c5b5"
+                title="Sage"
+              ></div>
+              <div
+                class="colour-dot"
+                data-colour="Charcoal"
+                style="background: #3a3a3a"
+                title="Charcoal"
+              ></div>
+              <div
+                class="colour-dot"
+                data-colour="Ivory"
+                style="background: #f0ede6"
+                title="Ivory"
+              ></div>
+            </div>
+
+            <div class="product-info__divider"></div>
+
+            <!-- Actions -->
+            <div class="product-info__actions">
+              <button
+                class="btn-add-cart"
+                data-add-cart
+                data-id="silk-dream-set"
+                data-name="The Silk Dream Set"
+                data-price="18500"
+                data-tag="Women's Collection"
+              >
+                Add to Bag
+              </button>
+              <button class="btn-wishlist" title="Save to Wishlist">♡</button>
+            </div>
+
+            <!-- Accordion -->
+            <div class="accordion">
+              <div class="accordion__item open">
+                <button class="accordion__trigger">
+                  Description <span class="accordion__icon">+</span>
+                </button>
+                <div class="accordion__body">
+                  The Silk Dream Set is crafted from our signature breathable
+                  fabric blend — soft enough to sleep in, elegant enough to feel
+                  intentional. The set includes a relaxed-fit top and wide-leg
+                  bottoms, designed for comfort without compromising on style.
+                </div>
+              </div>
+              <div class="accordion__item">
+                <button class="accordion__trigger">
+                  Fabric & Care <span class="accordion__icon">+</span>
+                </button>
+                <div class="accordion__body">
+                  95% Premium Modal, 5% Elastane. Machine wash cold on gentle
+                  cycle. Do not bleach. Tumble dry low. Iron on low heat if
+                  needed.
+                </div>
+              </div>
+              <div class="accordion__item">
+                <button class="accordion__trigger">
+                  Sizing & Fit <span class="accordion__icon">+</span>
+                </button>
+                <div class="accordion__body">
+                  This set runs true to size. For a more relaxed fit, size up.
+                  The model is 5'7" and wears a size S. See our full
+                  <a href="#" style="color: var(--olive)">size guide</a> for
+                  measurements.
+                </div>
+              </div>
+              <div class="accordion__item">
+                <button class="accordion__trigger">
+                  Delivery & Returns <span class="accordion__icon">+</span>
+                </button>
+                <div class="accordion__body">
+                  Standard delivery: 3–5 working days (₦2,500). Free delivery on
+                  orders above ₦50,000. Returns accepted within 14 days of
+                  delivery — items must be unworn and in original packaging.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- You may also like -->
+        <div style="margin-top: 6rem">
+          <div class="section-header reveal">
+            <div>
+              <div class="eyebrow">More to Dream In</div>
+              <h2 class="section-title">You May Also Like</h2>
+            </div>
+            <a href="shop.html" class="btn-text">View All</a>
+          </div>
+          <div class="shop-grid reveal">
+            <article class="card reveal-d1">
+              <div class="card__img-zone">
+                <span class="card__placeholder">🌙</span>
+                <div class="card__overlay">
+                  <a href="product.html" class="card__cta">Quick View</a>
+                </div>
+              </div>
+              <div class="card__body">
+                <div class="card__tag">Women's</div>
+                <div class="card__name">The Velvet Rest Robe</div>
+                <div class="card__price">₦22,000</div>
+              </div>
+            </article>
+            <article class="card reveal-d2">
+              <div
+                class="card__img-zone"
+                style="background: linear-gradient(135deg, #c8c8c8, #d8d8d8)"
+              >
+                <span class="card__placeholder">💤</span>
+                <div class="card__overlay">
+                  <a href="couples.html" class="card__cta">View Set</a>
+                </div>
+              </div>
+              <div class="card__body">
+                <div class="card__tag">Couples Set</div>
+                <div class="card__name">Dreaming Together</div>
+                <div class="card__price">₦32,000</div>
+              </div>
+            </article>
+            <article class="card reveal-d3">
+              <div class="card__img-zone">
+                <span class="card__placeholder">🌙</span>
+                <div class="card__overlay">
+                  <a href="product.html" class="card__cta">Quick View</a>
+                </div>
+              </div>
+              <div class="card__body">
+                <div class="card__tag">Women's</div>
+                <div class="card__name">The Soft Night Shorts</div>
+                <div class="card__price">₦11,000</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__top">
+        <div>
+          <div class="footer__brand-name">Molà</div>
+          <div class="footer__tagline">A Dream You Can Wear 💤</div>
+          <div class="footer__social">
+            <a href="#">Instagram</a>
+            <a href="#">TikTok</a>
+            <a href="#">WhatsApp</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Shop</div>
+          <ul class="footer__links">
+            <li><a href="shop.html">Women's</a></li>
+            <li><a href="shop.html">Men's</a></li>
+            <li><a href="couples.html">Couples Sets</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Help</div>
+          <ul class="footer__links">
+            <li><a href="#">Sizing Guide</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Contact</div>
+          <ul class="footer__links">
+            <li><a href="mailto:hello@molabrand.ng">hello@molabrand.ng</a></li>
+            <li><a href="#">+234 905 432 5211</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__copy">© 2025 Molà. All rights reserved.</div>
+        <div class="footer__mo">MO</div>
+        <div class="footer__legal">
+          <a href="#">Privacy</a><a href="#">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/nav.js"></script>
+    <script src="assets/js/reveal.js"></script>
+    <script>
+      /* Colour dot label update */
+      document.querySelectorAll(".colour-dot").forEach(function (dot) {
+        dot.addEventListener("click", function () {
+          document.getElementById("selectedColour").textContent =
+            dot.dataset.colour;
+        });
+      });
+    </script>
+  </body>
+</html>
